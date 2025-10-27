@@ -1,0 +1,428 @@
+            * {
+                padding: 0;
+                margin: 0;
+            }
+            
+            .nav1 {
+                background-color: black;
+                justify-content: center;
+                display: flex;
+                background-color: #1e1e1e;
+            }
+            
+            .body h2 span {
+                color: #f84d42;
+            }
+            
+            .accordion-body {
+                list-style: none;
+            }
+            
+            .body h2 {
+                margin: 20px;
+                color: #fff;
+                float: left;
+                font-family: sans-serif;
+                position: relative;
+                font-size: 17px;
+                float: left;
+            }
+            
+            .location {
+                color: red;
+            }
+            
+            .body h4 {
+                color: #fff;
+                float: right;
+                font-size: 17px;
+                font-family: sans-serif;
+                margin: 20px;
+                margin-left: 10px;
+            }
+            
+            .Follow {
+                border: 1px solid transparent;
+                width: 260px;
+                display: flex;
+                justify-content: center;
+            }
+            
+            .Follow h3 {
+                color: #fff;
+                font-size: 17px;
+            }
+            
+            .icon {
+                color: #525252;
+                margin: 5px 10px;
+                font-size: 18px;
+            }
+            
+            .icon:hover {
+                color: #f84d42;
+            }
+            
+            .logo {
+                margin: 0 10px;
+            }
+            
+            .nav-item {
+                margin: 10px;
+                font-weight: 550;
+                color: #343434;
+                font-family: sans-serif;
+                font-size: 17px;
+            }
+            
+            .dropdown-item:hover {
+                padding-left: 22px;
+                transition: ease 0.5s;
+                background-color: #343434;
+                color: #fff;
+            }
+            
+            .dropdown-menu {
+                margin: 0;
+            }
+            
+            .nav-link:hover {
+                color: #f84d42;
+            }
+            
+            .dropdown:hover .dropdown-menu {
+                display: block;
+            }
+            
+            .Search {
+                color: #343455;
+                font-size: 25px;
+                margin-right: 10px;
+                margin-top: 10px;
+                font-weight: 300;
+            }
+            
+            .user {
+                color: #343455;
+                font-size: 25px;
+                margin-right: 80px;
+                margin-top: 10px;
+                font-weight: 400;
+            }
+            
+            .iner_line {
+                border: 1px solid #000;
+                background-color: #343455;
+                width: 1px;
+                height: 20px;
+                margin: 30px 30px;
+            }
+            
+            .DONATE_button {
+                margin: 0 15px;
+                padding: 10px 24px;
+                border: none;
+                background-color: #F84D42;
+                border-radius: 6px;
+                color: white;
+                font-family: sans-serif;
+                font-weight: 600;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+                transition: all ease 0.3s;
+                position: relative;
+            }
+            
+            .DONATE_button::after {
+                content: "";
+                height: 100%;
+                width: 100%;
+                left: 0;
+                bottom: 0;
+                position: absolute;
+                border-radius: 6px;
+                transition: all ease 0.3s;
+                border: 1px dashed #F84D42 !important;
+            }
+            
+            .DONATE_button:hover::after {
+                left: -5px;
+                bottom: -6px;
+                transition: all ease 0.3s;
+            }
+            
+            .DONATE_button:hover,
+            .DONATE_button:focus {
+                background-color: #F84D42 !important;
+                border-radius: 6px;
+                color: white !important;
+                font-family: sans-serif;
+                font-weight: 600 !important;
+            }
+            
+            .button-off {
+                background-color: transparent;
+                border: 1px solid #000;
+            }
+            
+            .btn-check:checked+.btn,
+            .btn.active,
+            .btn.show,
+            .btn:first-child:active,
+             :not(.btn-check)+.btn:active {
+                background-color: transparent;
+                border-color: transparent !important;
+            }
+            
+            .btn-close {
+                border: 1px solid transparent;
+                background-color: red !important;
+                color: #fff !important;
+                opacity: 1 !important;
+            }
+            
+            .btn-close:hover {
+                background-color: #fff !important;
+                color: black !important;
+            }
+            
+            .offcanvas-body,
+            .offcanvas {
+                background-color: #1e1e1e;
+            }
+            
+            .logo1 img {
+                width: 200px;
+                height: 50px;
+            }
+            
+            .accordion-button::after {
+                height: 0px !important;
+                width: 0px !important;
+            }
+            
+            .accordion-button {
+                background-color: #000 !important;
+                display: flex !important;
+                justify-content: space-between;
+                color: #fff !important;
+            }
+            
+            .logo2 {
+                border: 1px solid #fff;
+                height: 30px;
+                width: 30px;
+            }
+            
+            .logo2:hover {
+                background-color: #F84D42;
+            }
+            
+            .menu {
+                color: #fff;
+                list-style: none;
+                margin: 30px 10px;
+            }
+            
+            .menu_1 {
+                background-color: #1e1e1e;
+                color: #fff;
+                border: 1px solid transparent;
+                border-bottom: 1px solid #fff;
+            }
+            
+            .inner_hh {
+                border: 1px solid white;
+                height: 34px;
+                width: 34px;
+                position: absolute;
+                right: 18px;
+                color: #fff;
+            }
+            
+            .accordion-button:not(.collapsed)::after:hover .inner_hh,
+            .accordion-button::after:hover .inner_hh {
+                background-color: #F84D42 !important;
+            }
+            
+            .inner_hh:hover {
+                background-color: red;
+            }
+            
+            .accordion-button {
+                background-color: transparent !important;
+                color: white !important;
+            }
+            
+            .accordion {
+                background-color: transparent !important;
+            }
+            
+            .accordion-item {
+                color: white !important;
+                background-color: transparent !important;
+                border: none !important;
+                position: relative;
+            }
+            
+            .accordion-button:not(.collapsed)::after {
+                background-image: url(/images/add-line.png) !important;
+                transform: rotate(-138deg) !important;
+                z-index: 10;
+                font-size: 400 !important;
+                transition: ease 0.5s !important;
+            }
+            
+            .accordion-button::after {
+                background-image: url(/images/add-line.png) !important;
+                height: 30px !important;
+                width: 30px !important;
+                background-size: cover !important;
+                z-index: 10;
+            }
+            
+            .inner_hh {
+                border: 1px solid white;
+                height: 34px;
+                width: 34px;
+                position: absolute;
+                right: 18px;
+            }
+            
+            .accordion-button::after:hover .accordion-button {
+                color: red !important;
+            }
+            
+            .accordion-button {
+                border-bottom: 1px solid #fff;
+            }
+            
+            .accordion-button:focus {
+                box-shadow: none !important;
+            }
+            
+            .button_1 {
+                color: #fff;
+                background-color: #1e1e1e !important;
+                border-bottom: 1px solid #fff;
+            }
+            
+            .button_1:focus {
+                box-shadow: none;
+                background-color: #1e1e1e;
+                color: #fff;
+            }
+            
+            .box {
+                border: 1px solid transparent;
+                margin-top: 50px;
+                height: 400px;
+                width: 100%;
+            }
+            
+            .box h2 {
+                font-size: 25px;
+                color: #fff;
+                margin: 15px 5px;
+                width: 150px;
+                height: 20px;
+            }
+            
+            .box1 {
+                border: 1px solid #f84d42;
+                height: 1px;
+                width: 110px;
+                margin-left: 5px;
+            }
+            
+            .menu12 {
+                margin-top: 20px;
+                padding: 0px;
+            }
+            
+            .location {
+                color: #f84d42;
+                font-size: 18px;
+                margin: 3px 0;
+                float: left;
+            }
+            
+            .text {
+                color: #fff;
+                margin: 20px 30px;
+                list-style: none;
+            }
+            
+            .number {
+                text-decoration: none;
+                color: #fff;
+            }
+            
+            .number:hover {
+                color: #f84d42;
+                text-decoration: none;
+            }
+            
+            .facebook li {
+                display: flex;
+            }
+            
+            .face {
+                text-decoration: none;
+                color: #555555;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                height: 50px;
+                width: 50px;
+                border-radius: 50%;
+                background-color: #fff;
+                margin: 20px 8px;
+                transition: ease-out 0.4s;
+            }
+            
+            .button-off {
+                border: 1px solid transparent;
+            }
+            
+            .face:hover {
+                background-color: #f84d42;
+                color: #fff;
+            }
+            
+            .Search_barr {
+                margin-right: 30px;
+                font-size: 20px;
+                margin-top: 12px;
+                font-weight: 300;
+            }
+            
+            .hero li {
+                list-style: none;
+            }
+            
+            .hero .dropdown-item:hover {
+                padding: 0px !important;
+            }
+            
+            @media (min-width: 0px) and (max-width: 668px) {
+                .body {
+                    display: none;
+                }
+                .Follow {
+                    margin: 0 auto;
+                }
+            }
+            
+            @media (min-width: 0px) and (max-width: 668px) {}
+            
+            .bg_images {
+                background-image: url(../images/slide-3.jpg);
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+                object-fit: cover;
+                padding: 10px 10px;
+                width: 100%;
+                height: auto;
+            }

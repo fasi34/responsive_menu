@@ -1,0 +1,408 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.nav_one {
+    background-color: #1e1e1e;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.body {
+    display: flex;
+}
+
+.body h4 {
+    color: white;
+    font-size: 16px;
+    font-family: sans-serif;
+    margin: 0;
+    position: relative;
+    font-weight: 400;
+}
+
+.body h4::after {
+    content: "";
+    position: absolute;
+    right: -20px;
+    height: 80%;
+    background-color: #4b4b4b;
+    width: 1px;
+    top: 9%;
+}
+
+.body h4 span {
+    color: red;
+}
+
+.body h3 {
+    color: white;
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: 400;
+    margin: 0;
+    position: relative;
+    margin-left: 40px;
+}
+
+.body h3 span {
+    color: red;
+    margin-right: 3px;
+}
+
+.icon_list {
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+.icon_list h5 {
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0;
+    position: relative;
+}
+
+.icon_list h5::after {
+    content: "";
+    position: absolute;
+    width: 6px;
+    height: 1.4px;
+    right: -14px;
+    background-color: white;
+    top: 55%;
+}
+
+.inner_icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 20px;
+}
+
+.icon:hover {
+    color: red;
+}
+
+.inner_icons i {
+    font-size: 17px;
+    padding: 0 5px;
+}
+
+.inner_div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner_div i {
+    font-size: 20px;
+    padding: 0 30px;
+}
+
+.inner_div button {
+    margin: 0 15px;
+    padding: 10px 24px;
+    border: none;
+    background-color: #F84D42;
+    border-radius: 6px;
+    color: white;
+    font-family: sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all ease 0.3s;
+    position: relative;
+}
+
+.inner_div button::after {
+    content: "";
+    height: 100%;
+    width: 100%;
+    left: 0px;
+    bottom: 0px;
+    position: absolute;
+    border-radius: 6px;
+    border: 1px dashed #F84D42;
+    transition: all ease 0.3s;
+}
+
+.inner_div button:hover:after {
+    left: -5px;
+    bottom: -6px;
+    transition: all ease 0.3s;
+}
+
+.btn-check:checked+.btn,
+.btn.active,
+.btn.show,
+.btn:first-child:active,
+ :not(.btn-check)+.btn:active {
+    background-color: transparent;
+    border-color: transparent !important;
+}
+
+.offcanvas {
+    background-color: #1E1E1E;
+}
+
+.clode_button {
+    border: none;
+    background-color: #F84D42;
+    padding: 8px 16px;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    z-index: 10;
+}
+
+.clode_button:hover,
+.clode_button:focus {
+    background-color: white;
+}
+
+.clode_button:focus i,
+.clode_button:hover i {
+    color: black !important;
+}
+
+.clode_button i {
+    font-size: 20px;
+}
+
+.logo_offcanva {
+    width: 70%;
+    margin-top: 20px;
+}
+
+.offcanvas-body p {
+    font-size: 20px;
+    font-weight: 400;
+    padding-top: 40px;
+}
+
+.accordion-button {
+    background-color: transparent !important;
+    color: white !important;
+}
+
+.accordion {
+    background-color: transparent !important;
+}
+
+.accordion-item {
+    color: white !important;
+    background-color: transparent !important;
+    border: none !important;
+    position: relative;
+}
+
+.accordion-button:not(.collapsed)::after {
+    background-image: url(/images/add-line.png);
+    transform: rotate(-138deg) !important;
+}
+
+.accordion-button::after {
+    background-image: url(/images/add-line.png);
+    height: 30px;
+    width: 30px;
+    background-size: cover !important;
+}
+
+.inner_hh {
+    border: 1px solid white;
+    height: 34px;
+    width: 34px;
+    position: absolute;
+    right: 18px;
+}
+
+.accordion-button:hover,
+.accordion-button:focus {
+    color: red !important;
+}
+
+.accordion-button {
+    border-bottom: 1px solid #fff;
+}
+
+.accordion-button:focus {
+    box-shadow: none !important;
+}
+
+.box1 {
+    border: 1px solid #ffffff;
+    height: 500px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.box1 ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.box1 ul h3 {
+    list-style: none;
+    margin-left: 20px;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #fff;
+}
+
+.bottom {
+    border: 1px solid red;
+    height: 1px;
+    width: 120px;
+    margin-left: 20px;
+}
+
+.loction {
+    color: #f84d42;
+    margin-left: 20px;
+    margin-top: 20px;
+    float: left;
+}
+
+.line {
+    color: #fff;
+    margin-top: 20px;
+    margin-left: 50px;
+    font-size: 17px;
+}
+
+.phone {
+    color: #f84d42;
+    margin-left: 20px;
+    margin-top: 20px;
+    float: left;
+}
+
+.line1 {
+    color: white;
+    margin-top: 20px;
+    margin-left: 50px;
+    font-size: 17px;
+}
+
+.line2 {
+    text-decoration: none;
+    color: white;
+}
+
+.line2:hover {
+    color: #f84d42;
+}
+
+.water {
+    border: 1px solid transparent;
+    height: 50px;
+    width: 50px;
+    margin-top: 50px;
+    margin-left: 30px;
+    border-radius: 50%;
+    background-color: white;
+    float: left;
+}
+
+.water:hover {
+    background-color: #f84d42;
+}
+
+.facebook {
+    margin-left: 19px;
+    margin-top: 15px;
+    color: #4b4b4b;
+    width: 25px;
+    height: 30px;
+    border: 1px solid transparent;
+    float: left;
+}
+
+.facebook:hover {
+    color: #fff;
+}
+
+.box2 {
+    border: 1px solid transparent;
+    height: 50px;
+    width: 50px;
+    margin-top: 50px;
+    margin-left: 20px;
+    border-radius: 50%;
+    background-color: white;
+    float: left;
+}
+
+.box2:hover {
+    background-color: #f84d42;
+}
+
+.twitter {
+    margin-left: 16px;
+    margin-top: 15px;
+    color: #4b4b4b;
+    width: 25px;
+    height: 30px;
+    border: 1px solid transparent;
+    float: left;
+}
+
+.twitter:hover {
+    color: #fff;
+}
+
+.box3 {
+    border: 1px solid transparent;
+    height: 50px;
+    width: 50px;
+    margin-top: 50px;
+    margin-left: 20px;
+    border-radius: 50%;
+    background-color: white;
+    float: left;
+}
+
+.box3:hover {
+    background-color: #f84d42;
+}
+
+.printerest {
+    margin-left: 17px;
+    margin-top: 15px;
+    color: #4b4b4b;
+    width: 25px;
+    height: 30px;
+    border: 1px solid transparent;
+    float: left;
+}
+
+.printerest:hover {
+    color: #fff;
+}
+
+@media (min-width: 0px) and (max-width: 668px) {
+    .body {
+        display: none;
+    }
+    .icon_list {
+        margin: 0 auto;
+    }
+    .icon_list h5 {
+        font-size: 20px;
+    }
+    .inner_icons i {
+        font-size: 19px;
+        color: #7d77778e;
+    }
+}
+
+@media (min-width: 0px) and (max-width: 1024px) {
+    .inner_div button {
+        display: none;
+    }
+}
